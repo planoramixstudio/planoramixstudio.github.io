@@ -1,0 +1,73 @@
+{
+  "slug": "tut-roombook-diffuser",
+  "locale": "en",
+  "width": 1920,
+  "height": 1200,
+  "device": "browser",
+  "app": "34d88bc7",
+  "frames": [
+    {
+      "img": "tut-roombook-diffuser-1.webp",
+      "box": {
+        "x": 9.85,
+        "y": 1.11,
+        "w": 8.73,
+        "h": 2.56
+      },
+      "kind": "tap"
+    },
+    {
+      "img": "tut-roombook-diffuser-2.webp",
+      "box": {
+        "x": 11.86,
+        "y": 4.78,
+        "w": 2.77,
+        "h": 2.67
+      },
+      "kind": "tap"
+    },
+    {
+      "img": "tut-roombook-diffuser-3.webp",
+      "box": {
+        "x": 20.82,
+        "y": 45.28,
+        "w": 51.67,
+        "h": 30.69
+      },
+      "kind": "look"
+    },
+    {
+      "img": "tut-roombook-diffuser-4.webp",
+      "box": {
+        "x": 0.14,
+        "y": 29.22,
+        "w": 2.78,
+        "h": 4.44
+      },
+      "kind": "tap"
+    },
+    {
+      "img": "tut-roombook-diffuser-5.webp",
+      "box": {
+        "x": 3.82,
+        "y": 36.89,
+        "w": 10.14,
+        "h": 2.67
+      },
+      "kind": "tap"
+    },
+    {
+      "img": "tut-roombook-diffuser-6.webp",
+      "box": {
+        "x": 3.47,
+        "y": 66.67,
+        "w": 13.61,
+        "h": 4.44
+      },
+      "kind": "draw"
+    }
+  ],
+  "result": {
+    "img": "tut-roombook-diffuser-r.webp"
+  }
+}

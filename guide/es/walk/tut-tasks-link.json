@@ -1,0 +1,43 @@
+{
+  "slug": "tut-tasks-link",
+  "locale": "es",
+  "width": 1920,
+  "height": 1200,
+  "device": "browser",
+  "app": "34d88bc7",
+  "frames": [
+    {
+      "img": "tut-tasks-link-1.webp",
+      "box": {
+        "x": 19.11,
+        "y": 62.44,
+        "w": 5.76,
+        "h": 2.44
+      },
+      "kind": "tap"
+    },
+    {
+      "img": "tut-tasks-link-2.webp",
+      "box": {
+        "x": 39.79,
+        "y": 27.56,
+        "w": 4.17,
+        "h": 6.67
+      },
+      "kind": "tap"
+    },
+    {
+      "img": "tut-tasks-link-3.webp",
+      "box": {
+        "x": 62,
+        "y": 91.83,
+        "w": 5.94,
+        "h": 4.89
+      },
+      "kind": "tap"
+    }
+  ],
+  "result": {
+    "img": "tut-tasks-link-r.webp"
+  }
+}
